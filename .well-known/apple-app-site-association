@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["4J2Y3R5P59.com.znikang.ibookstore"],
+        "components": [
+          { "/": "/ibookstore/setup*", "comment": "I我家書架：掃 QR Code 設定書單" }
+        ]
+      }
+    ]
+  }
+}
